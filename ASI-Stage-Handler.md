@@ -1,5 +1,6 @@
 
 ## ASI stage handler
+Inspired from https://github.com/amsikking/asi_MS_2000_500_CP.
 As shown in the figure below, the ASI stage handler needs three classes: the ASIStage class, the ASIStageAxis class and the SerialConnection class. 
 
 ### ASIStage class
