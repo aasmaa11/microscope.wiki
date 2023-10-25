@@ -29,3 +29,15 @@ To check if your handler runs as a device server, one can instantiate remote dev
 The asiStageInstance can then be used as an instance of the ASIStage class to perform changes on the stage. 
 
 ## Running Cockpit with a depot file
+To know the host and port on which the device server is running, a depot file must be passed to Cockpit. Below is an example of a depot file for an ASI stage handler that is running at the host ... and at the port ....
+
+    type: cockpit.devices.microscopeDevice.ASIStage
+    uri: PYRO:stage@localhost:8000
+    x-axis-name: x
+    y-axis-name: y
+    x-units-per-micron: 1
+    y-units-per-micron: 1
+
+Once the depot file is created, it must be passed to Cockpit using the following command.
+    
+    cockpit --depot-file DEPOT-CONFIG-PATH
