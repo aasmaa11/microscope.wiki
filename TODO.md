@@ -1,0 +1,9 @@
+* poster
+* add screw note to wiki (type of screw related to speed, resistance, pitch)
+* pyro note that functions need to be visible to be recognized by pyro
+* fix asi tests
+* fix snap image camera
+* acceptance tests for snap image camera in cockpit 
+* acceptance tests for asi on cockpit
+* test limits of each axis with the joystick
+
